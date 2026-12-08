@@ -1,11 +1,11 @@
-<script setup lang="ts"></script>
-
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
-</template>
+  <RouterLink to="/">
+    <button>Home</button>
+  </RouterLink>
 
-<style scoped></style>
+  <RouterLink to="/higher-or-lower">
+    <button>Higher or Lower</button>
+  </RouterLink>
+
+  <RouterView />
+</template>
