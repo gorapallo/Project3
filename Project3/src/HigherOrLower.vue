@@ -78,7 +78,7 @@ function makeGuess(guess) {
     <div class="chip-display">
   <span class="chip-icon">🪙</span>
   <div class="chip-info">
-    <span class="chip-label">YOUR BALANCE</span>
+    <span class="chip-label">Your Chips:</span>
     <span class="chip-amount">{{ chips.toLocaleString() }}</span>
   </div>
 </div>

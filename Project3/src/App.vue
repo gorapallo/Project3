@@ -4,6 +4,7 @@ import { ref, provide } from 'vue'
 
 const chips = ref(1000)
 
+
 provide('chips', chips)
 </script>
 
